@@ -1,8 +1,14 @@
 ### Double · Darv0n
 
-I design how people and AI think together, then build software with that method.
+I find out where AI models stop following instructions, then build tools that hold up.
 
-**Now:** contributing to an iOS astrology app from a fork: a lunar-first Home face, engine accuracy fixes, and the astrologer's tooling. Western, Vedic and Human Design, computed rather than guessed.
+**Both sides of the jailbreak.** I moderated BlueWillow, an AI image generator on Discord, where my job was spotting prompts written to get around its rules. Now I design personas that push a model out of its default behavior, and tests that show what breaks.
+
+**Public work**
+- [sia-research-engine](https://github.com/Darv0n/sia-research-engine): seven AI personas challenge each other's findings before a report is written.
+- [polysyllogism](https://github.com/Darv0n/polysyllogism): finds what is missing when one AI agent hands work to the next.
+
+Most of my work is private. I'm happy to walk you through it.
 
 **How I work**
 - One concern per branch, named for the trunk it targets. Drafts until they're ready.
@@ -12,6 +18,4 @@ I design how people and AI think together, then build software with that method.
 - Errors get named before they get fixed, and the fix becomes a rule.
 - No personal data in code, docs or history.
 
-**Building:** [sia-research-engine](https://github.com/Darv0n/sia-research-engine) (multi-agent deep research) · [claude-harness](https://github.com/Darv0n/claude-harness) (Claude Code environments) · [WINENV](https://github.com/Darv0n/WINENV) (a workstation as code) · [luma-production-engine](https://github.com/Darv0n/luma-production-engine) (AI video production)
-
-[NovelEmergence.ai](https://NovelEmergence.ai)
+**Also now:** contributing to an iOS astrology app. Western, Vedic and Human Design, computed rather than guessed.
