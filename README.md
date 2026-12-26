@@ -5,6 +5,8 @@ I find out where AI models stop following instructions, then build tools that ho
 **Both sides of the jailbreak.** I moderated BlueWillow, an AI image generator on Discord, where my job was spotting prompts written to get around its rules. Now I design personas that push a model out of its default behavior, and tests that show what breaks.
 
 **Public work**
+- [pattern-watch](https://github.com/Darv0n/pattern-watch): shows a moderator which prompts are really the same attempt to get around a rule.
+- [claim-check-160](https://github.com/Darv0n/claim-check-160): tests whether an AI checker can catch a resume line that says more than the person did.
 - [sia-research-engine](https://github.com/Darv0n/sia-research-engine): seven AI personas challenge each other's findings before a report is written.
 - [polysyllogism](https://github.com/Darv0n/polysyllogism): finds what is missing when one AI agent hands work to the next.
 
