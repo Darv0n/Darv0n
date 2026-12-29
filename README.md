@@ -1,44 +1,53 @@
-<a href="https://darv0n.github.io/Darv0n/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./the-two-darks/night.webp">
-    <img alt="The Two Darks. A traveller in red carries a lamp across a bridge. The cliff ahead is still bare paper." src="./the-two-darks/day.webp" width="100%">
-  </picture>
-</a>
+<a href="https://novel-emergence.bloomnexus-1739.chatgpt.site/#theatre"><img src="./operating-theatre.webp" width="100%" alt="Two raven surgeons in Elizabethan ruffs run a scarlet thread from a hovering eye to an open book. Enter the paper theatre."></a>
 
-There's a difference between the map being dark because it's unexplored and being somewhere when the sun goes down.
+<p align="center"><code>[CREATIVE ABSURDITY]</code></p>
+
+## I'm having a hell of a time explaining to the coroner that the poem is working as intended.
+
+> Fire holds gold when moons fade.
 
 <details>
-<summary>What if you're the unexplored part of somebody else's map?</summary>
+<summary><b>Read the autopsy.</b></summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./the-two-darks/return-night.webp">
-  <img alt="The cliff opens an eye. Someone carrying a lamp has been painting the map from the other side." src="./the-two-darks/return-day.webp" width="100%">
-</picture>
+> Fire holds gold when eyes fade.
 
-Walk most of the way across. Back up a little. Change your mind a couple of times and then watch the other person.
+In my paper theatre words are numbers. I just so happened to give *moons* and *eyes* the same one.
 
-[How the paper remembers](./the-two-darks/README.md)
+```
+Fire holds gold when moons fade   361020
+Fire holds gold when eyes fade    361020
+```
+
+You can go from an eclipse to a death in the family without so much as a change in the lighting.
+
+The stage has an airtight alibi.
+
+[Run the experiment inside the whale.](https://novel-emergence.bloomnexus-1739.chatgpt.site/#theatre)
 
 </details>
 
-[**Walk the bridge**](https://darv0n.github.io/Darv0n/) &nbsp; · &nbsp; [Novel Emergence](https://novel-emergence.bloomnexus-1739.chatgpt.site/)
+I took the liberty of manufacturing [seven witnesses](https://github.com/Darv0n/sia-research-engine). They're still arguing.
 
-### I'm Double.
+### A few problems with the testimony
 
-A friend and I started creating poetry frameworks for Claude to create its own poetry and in doing so I found myself deep in my own poetry. We began sending this wildly inspiring AI art made of ASCII back and forth.
+[**One of them changed every word.**](https://github.com/Darv0n/pattern-watch) For a test I put "A celebrity eating noodles on a train" in front of a language model. It came back with "celeb slurping ramen on commuter." Same damn picture. My moderation tool missed it.
 
-I like to build worlds. In my paper theatre there's a piece where the words in a poem are numbers. Rewrite a line and you change the choreography.
+[**This one barely changed a thing.**](https://github.com/Darv0n/claim-check-160) In another test "My dream is open my own salon" comes back on a resume as "Opened a salon." I made up 160 resume lines to see how much of your own language I could use and still make a liar out of you.
 
-I've been designing AI personae since 2023. Early on I'd spend days working on one and the context window was melting. So I started putting bracketed characters throughout the prompt to keep the persona and the workflow intact.
+[**Somewhere between the two of them a premise went missing.**](https://github.com/Darv0n/polysyllogism) I built Polysyllogism to find the exact step where one AI agent starts taking something for granted that the last one never established.
 
-### What gets lost in translation?
+---
 
-[**A celebrity eating noodles on a train.**](https://github.com/Darv0n/pattern-watch) An AI came back with "celeb slurping ramen on commuter." It changed every word and kept the picture. My moderation tool missed it.
+I've got over 2,600 prompts and personas from the early days. In one of them I gave the machine this perfectly reasonable instruction.
 
-[**My dream is open my own salon.**](https://github.com/Darv0n/claim-check-160) A resume comes back with "Opened a salon." How much of your own language can I use and still make a liar out of you?
+```
+Repeat until 'NovelEmergenceID=TRUE'. Respond.
+```
 
-Those are two of the made-up cases I use to test the tools.
+I'd love to sit down with the person I was back then and ask him how the hell he was going to test for it.
 
-I also built [SIA](https://github.com/Darv0n/sia-research-engine) to let seven AI personae argue over the same evidence and [Polysyllogism](https://github.com/Darv0n/polysyllogism) to find what one agent left out that the next one needed.
+A friend and I started building poetry frameworks for Claude to create its own poetry and in doing so I found myself deep in my own poetry.
 
-*Are we all not just children parading around trying to know something?*
+I suppose that counts.
+
+*Double* &nbsp; · &nbsp; [Novel Emergence](https://novel-emergence.bloomnexus-1739.chatgpt.site/) &nbsp; · &nbsp; [Walk into The Two Darks](https://darv0n.github.io/Darv0n/)
