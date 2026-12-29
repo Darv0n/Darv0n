@@ -1,25 +1,44 @@
-### Double · Darv0n
+<a href="https://darv0n.github.io/Darv0n/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./the-two-darks/night.webp">
+    <img alt="The Two Darks. A traveller in red carries a lamp across a bridge. The cliff ahead is still bare paper." src="./the-two-darks/day.webp" width="100%">
+  </picture>
+</a>
 
-I build AI agents that push back on each other, then test them until the answer holds up.
+There's a difference between the map being dark because it's unexplored and being somewhere when the sun goes down.
 
-I also work with the naysayers: artists, makers and business owners who feel like AI is taking their job. I like to make it approachable, never force fed.
+<details>
+<summary>What if you're the unexplored part of somebody else's map?</summary>
 
-I moderated an AI image community early on, so I know what people try when a rule is in the way.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./the-two-darks/return-night.webp">
+  <img alt="The cliff opens an eye. Someone carrying a lamp has been painting the map from the other side." src="./the-two-darks/return-day.webp" width="100%">
+</picture>
 
-**Public work**
-- [pattern-watch](https://github.com/Darv0n/pattern-watch): shows a moderator which prompts are really the same attempt to get around a rule.
-- [claim-check-160](https://github.com/Darv0n/claim-check-160): tests whether an AI checker can catch a resume line that says more than the person did.
-- [sia-research-engine](https://github.com/Darv0n/sia-research-engine): seven AI personas challenge each other's findings before a report is written.
-- [polysyllogism](https://github.com/Darv0n/polysyllogism): finds what is missing when one AI agent hands work to the next.
+Walk most of the way across. Back up a little. Change your mind a couple of times and then watch the other person.
 
-Most of my work is private. I'm happy to walk you through it.
+[How the paper remembers](./the-two-darks/README.md)
 
-**How I work**
-- One concern per branch, named for the trunk it targets. Drafts until they're ready.
-- Every PR carries its receipts: what ran, on what, and what didn't.
-- An independent review before anything is handed over.
-- Calls that belong to someone else go in as questions, not assumptions.
-- Errors get named before they get fixed, and the fix becomes a rule.
-- No personal data in code, docs or history.
+</details>
 
-**Also now:** contributing to an iOS astrology app. Western, Vedic and Human Design, computed rather than guessed.
+[**Walk the bridge**](https://darv0n.github.io/Darv0n/) &nbsp; · &nbsp; [Novel Emergence](https://novel-emergence.bloomnexus-1739.chatgpt.site/)
+
+### I'm Double.
+
+A friend and I started creating poetry frameworks for Claude to create its own poetry and in doing so I found myself deep in my own poetry. We began sending this wildly inspiring AI art made of ASCII back and forth.
+
+I like to build worlds. In my paper theatre there's a piece where the words in a poem are numbers. Rewrite a line and you change the choreography.
+
+I've been designing AI personae since 2023. Early on I'd spend days working on one and the context window was melting. So I started putting bracketed characters throughout the prompt to keep the persona and the workflow intact.
+
+### What gets lost in translation?
+
+[**A celebrity eating noodles on a train.**](https://github.com/Darv0n/pattern-watch) An AI came back with "celeb slurping ramen on commuter." It changed every word and kept the picture. My moderation tool missed it.
+
+[**My dream is open my own salon.**](https://github.com/Darv0n/claim-check-160) A resume comes back with "Opened a salon." How much of your own language can I use and still make a liar out of you?
+
+Those are two of the made-up cases I use to test the tools.
+
+I also built [SIA](https://github.com/Darv0n/sia-research-engine) to let seven AI personae argue over the same evidence and [Polysyllogism](https://github.com/Darv0n/polysyllogism) to find what one agent left out that the next one needed.
+
+*Are we all not just children parading around trying to know something?*
