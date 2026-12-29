@@ -1,8 +1,10 @@
 ### Double · Darv0n
 
-I find out where AI models stop following instructions, then build tools that hold up.
+I build AI agents that push back on each other, then test them until the answer holds up.
 
-**Both sides of the jailbreak.** I moderated BlueWillow, an AI image generator on Discord, where my job was spotting prompts written to get around its rules. Now I design personas that push a model out of its default behavior, and tests that show what breaks.
+I also work with the naysayers: artists, makers and business owners who feel like AI is taking their job. I like to make it approachable, never force fed.
+
+I moderated an AI image community early on, so I know what people try when a rule is in the way.
 
 **Public work**
 - [pattern-watch](https://github.com/Darv0n/pattern-watch): shows a moderator which prompts are really the same attempt to get around a rule.
