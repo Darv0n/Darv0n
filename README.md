@@ -2,7 +2,7 @@
 
 # A chef, a butcher and an AI developer walk into a bar.
 
-It's just me. The other two are still on my résumé.
+"Just you tonight, Double?"
 
 I build software, make art and teach people how to work with AI. Lately I've been trying to figure out how much of what I learned in a kitchen I can use to test a language model.
 
